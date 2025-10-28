@@ -1,8 +1,22 @@
+// import Image from "next/image";
 
-export default function Home() {
+import About from "./component/About/About";
+import Contact from "./component/Contact/Contact";
+import Footer from "./component/Footer/Footer";
+import Home from "./component/Home/Home";
+import News from "./component/NewsAndEvents/News";
+import Services from "./component/Services/Services";
+
+
+export default function page() {
   return (
-    <div>
-     home page
-    </div>
+    <>
+      <Home />
+      <About />
+      <Services />
+      <News />
+      <Contact />
+      <Footer />
+    </>
   );
 }
